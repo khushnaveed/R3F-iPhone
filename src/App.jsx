@@ -1,8 +1,11 @@
+import { Canvas } from '@react-three/fiber'
 import React from 'react'
 
 function App() {
   return (
-    <div>App</div>
+    <Canvas className='w-full h-full'>
+      
+    </Canvas>
   )
 }
 
