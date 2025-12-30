@@ -9,7 +9,7 @@ Title: Iphone 17 pro
 import React, { useRef } from 'react'
 import { useGLTF } from '@react-three/drei'
 
-export function Iphone(props) {
+export default function Iphone(props) {
   const { nodes, materials } = useGLTF('/models/iphone_17_pro.glb')
   return (
     <group {...props} dispose={null}>
