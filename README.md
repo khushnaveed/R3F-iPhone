@@ -26,6 +26,11 @@ An interactive 3D iPhone viewer built with React Three Fiber, featuring real-tim
 - **Tailwind CSS 4.1.18** - Utility-first CSS framework
 - **React Responsive 10.0.1** - Media query hooks
 
+## 🛠️ Live Preview
+
+https://github.com/user-attachments/assets/bcb874fa-a1eb-4301-a9c4-adc1aeac6203
+
+
 ## 📦 Installation
 
 1. **Clone the repository**
